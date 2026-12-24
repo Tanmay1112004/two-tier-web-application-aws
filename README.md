@@ -1,1 +1,0 @@
-# two-tier-web-application-aws
