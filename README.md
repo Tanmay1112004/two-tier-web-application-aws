@@ -1280,5 +1280,19 @@ Stopping EC2 does not stop RDS charges. Stopping RDS is also not a permanent sol
 
 ---
 
+# FINAL PROJECT SUMMARY
 
+**Project:** AWS Two-Tier Student Management System
+
+**Frontend/Web Tier:** Apache + PHP on Ubuntu EC2
+
+**Database Tier:** Amazon RDS MySQL
+
+**Networking:** Custom VPC, public subnet, two private subnets, Internet Gateway and route tables
+
+**Security:** Separate web and database security groups; private database access
+
+**Application Features:** Add, View, Edit and Delete student records
+
+**Portfolio Outcome:** A practical AWS cloud project demonstrating networking, Linux administration, EC2, RDS, PHP, MySQL and basic cloud security.
 
