@@ -6,7 +6,7 @@
 
 **Project Type:** Cloud / AWS / Linux / Web Application
 
-**Difficulty:** Intermediate
+
 
 ### Project Objective
 
